@@ -183,6 +183,10 @@ node app.js ls
 
 ## 🖥️ TUI Monitor Controls
 
+<img src="images/image1.png" alt="">
+
+<img src="images/image2.png" alt="">
+
 | Key | Action |
 | :--- | :--- |
 | `↑` / `↓` | Select worker process |
