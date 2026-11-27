@@ -183,9 +183,9 @@ node app.js ls
 
 ## 🖥️ TUI Monitor Controls
 
-<img src="images/image1.png" alt="">
+<img src="https://raw.githubusercontent.com/SeRj-ThuramS/node-worker-rpc-fast/refs/heads/master/images/image1.png" alt="">
 
-<img src="images/image2.png" alt="">
+<img src="https://raw.githubusercontent.com/SeRj-ThuramS/node-worker-rpc-fast/refs/heads/master/images/image2.png" alt="">
 
 | Key | Action |
 | :--- | :--- |

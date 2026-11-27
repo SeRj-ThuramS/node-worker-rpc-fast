@@ -1,6 +1,6 @@
 {
     "name": "worker-rpc-fast",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "description": "High-performance Node.js multi-process worker manager with zero-copy Shared Memory (SHM) IPC, Proxy RPC, CPU pinning, directory-based config hot-reload, and built-in TUI monitor.",
     "type": "module",
     "main": "./src/index.js",
