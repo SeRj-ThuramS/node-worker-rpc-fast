@@ -1,0 +1,43 @@
+{
+    "name": "worker-rpc-fast",
+    "version": "0.0.1",
+    "description": "High-performance Node.js multi-process worker manager with zero-copy Shared Memory (SHM) IPC, Proxy RPC, CPU pinning, directory-based config hot-reload, and built-in TUI monitor.",
+    "type": "module",
+    "main": "./src/index.js",
+    "exports": {
+        ".": "./src/index.js",
+        "./runtime": "./src/runtime/index.js"
+    },
+    "files": [
+        "src/",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "test": "node --test tests/**/*.test.js",
+        "prepublishOnly": "npm test"
+    },
+    "keywords": [
+        "worker",
+        "ipc",
+        "rpc",
+        "shared-memory",
+        "shm",
+        "child-process",
+        "tui",
+        "monitor",
+        "process-manager",
+        "cpu-pinning"
+    ],
+    "author": "Arthur Zarembo",
+    "license": "MIT",
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "optionalDependencies": {
+        "@raygun-nickj/mmap-io": "^1.2.3"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}
