@@ -1,0 +1,6 @@
+tests/
+.github/
+.vscode/
+.idea/
+*.tgz
+.DS_Store
